@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practicing the GitHub Flow.
+This is my first repository i created using GitHub and it is for practicing the GitHub Flow.
